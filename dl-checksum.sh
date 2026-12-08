@@ -36,10 +36,12 @@ dl_ver () {
     local lchecksums=$DIR/${APP}-checksums-${ver}.txt
     curl -fsSL --proto '=https' --tlsv1.2 -o "$lchecksums" "$checksums_url"
 
-    printf "  # %s\n" $checksums_url
-    printf "  '%s':\n" $ver
-    dl $ver $lchecksums linux amd64
-    dl $ver $lchecksums linux arm64
+    printf "  # %s\n" "$checksums_url"
+    printf "  '%s':\n" "$ver"
+    dl "$ver" "$lchecksums" linux amd64
+    dl "$ver" "$lchecksums" linux arm64
 }
 
-dl_ver ${1:-0.40.19}
+for v in "${@:-0.40.21}"; do
+    dl_ver "$v"
+done
