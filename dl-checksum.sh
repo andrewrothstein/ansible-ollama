@@ -42,6 +42,6 @@ dl_ver () {
     dl "$ver" "$lchecksums" linux arm64
 }
 
-for v in "${@:-0.40.21}"; do
+for v in "${@:-0.40.22}"; do
     dl_ver "$v"
 done
