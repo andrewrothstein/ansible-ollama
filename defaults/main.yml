@@ -1,6 +1,6 @@
 ---
 # defaults file for ollama
-ollama_ver: 0.40.25
+ollama_ver: 0.40.26
 ollama_mirror: https://github.com/ollama/ollama/releases/download
 ollama_arch_map:
   aarch64: arm64
@@ -811,3 +811,9 @@ ollama_checksums:
     linux-amd64: sha256:48dae470e2cf4a5d42d36dcf8a9364facef4bd277bf2a7a5e7518a9991d4ef99
     # https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-linux-arm64.tar.zst
     linux-arm64: sha256:cdc2e8b70f6550fc42979eafc2dc1b8d1d2ed9343f430660696bb0a81027c373
+  # https://github.com/ollama/ollama/releases/download/v0.40.26/sha256sum.txt
+  '0.40.26':
+    # https://github.com/ollama/ollama/releases/download/v0.40.26/ollama-linux-amd64.tar.zst
+    linux-amd64: sha256:af4d3fd9162092b20626fcf1c28903d45fffe4b32a58a10343121467122a802d
+    # https://github.com/ollama/ollama/releases/download/v0.40.26/ollama-linux-arm64.tar.zst
+    linux-arm64: sha256:9be76f2e6c315b9d60b4a4bdcf6620e91bb742ab238f0daffb71a4c8e110aaaa
